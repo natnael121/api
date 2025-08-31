@@ -1,0 +1,11 @@
+{
+  "name": "supplier-menu-integration-api",
+  "version": "1.0.0",
+  "description": "API integration between Supplier Portal and Menu Platform",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "@vercel/node": "^2.0.0"
+  }
+}
